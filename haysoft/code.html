@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="HaySoft Systems - Solutions numériques sur mesure pour entreprises haïtiennes. Web, mobile, cloud, support 24/7. Transformez votre entreprise avec nos services de classe mondiale."/>
+<meta name="keywords" content="développement web, application mobile, solutions IT, cloud, digital transformation, Haiti, Haïti, software"/>
+<meta name="author" content="HaySoft Systems"/>
+<meta name="theme-color" content="#0052cc"/>
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://haysoft.ht"/>
+<meta property="og:title" content="HaySoft Systems | Transformez Votre Entreprise"/>
+<meta property="og:description" content="Solutions numériques sur mesure pour les entreprises haïtiennes avec ingénierie de classe mondiale."/>
+<meta property="og:image" content="https://haysoft.ht/assets/images/hero-dashboard.jpg"/>
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image"/>
+<meta property="twitter:url" content="https://haysoft.ht"/>
+<meta property="twitter:title" content="HaySoft Systems | Transformez Votre Entreprise"/>
+<meta property="twitter:description" content="Solutions numériques sur mesure pour les entreprises haïtiennes."/>
+<meta property="twitter:image" content="https://haysoft.ht/assets/images/hero-dashboard.jpg"/>
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230052cc' width='100' height='100'/><text x='50' y='65' font-size='60' font-weight='bold' text-anchor='middle' fill='white' font-family='sans-serif'>HS</text></svg>"/>
+<title>HaySoft Systems | Transformez Votre Entreprise</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Roboto:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<!-- Swiper CSS for Testimonials Carousel -->
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+<!-- AOS CSS for Scroll Animations -->
+<link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet"/>
+<!-- GLightbox CSS for Image Lightbox -->
+<link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "on-secondary-fixed-variant": "#7500cc",
+                "on-primary-fixed-variant": "#00207e",
+                "tertiary": "#8ff5ff",
+                "outline-variant": "#3b4861",
+                "primary-container": "#859aff",
+                "background": "#010e24",
+                "secondary-fixed": "#e4c6ff",
+                "primary-fixed-dim": "#718bff",
+                "error": "#ff6e84",
+                "surface-bright": "#152c4e",
+                "inverse-on-surface": "#48556e",
+                "on-tertiary-container": "#005359",
+                "surface-tint": "#97a9ff",
+                "inverse-surface": "#f9f9ff",
+                "secondary": "#bf81ff",
+                "primary-dim": "#3e65ff",
+                "on-tertiary-fixed": "#003f43",
+                "surface-container-highest": "#102645",
+                "on-error": "#490013",
+                "surface": "#010e24",
+                "surface-variant": "#102645",
+                "on-secondary-container": "#f0dcff",
+                "surface-dim": "#010e24",
+                "on-surface": "#dbe6ff",
+                "outline": "#687690",
+                "on-primary-fixed": "#000000",
+                "surface-container-lowest": "#000000",
+                "tertiary-fixed": "#00eefc",
+                "on-surface-variant": "#9eabc8",
+                "error-dim": "#d73357",
+                "on-tertiary": "#005d63",
+                "secondary-container": "#7701d0",
+                "primary-fixed": "#859aff",
+                "primary": "#97a9ff",
+                "tertiary-dim": "#00deec",
+                "on-background": "#dbe6ff",
+                "on-primary-container": "#001867",
+                "surface-container-low": "#02132b",
+                "on-tertiary-fixed-variant": "#005e64",
+                "error-container": "#a70138",
+                "tertiary-fixed-dim": "#00deec",
+                "surface-container-high": "#0b203d",
+                "secondary-dim": "#9c42f4",
+                "secondary-fixed-dim": "#dab4ff",
+                "on-secondary": "#32005c",
+                "on-secondary-fixed": "#4e008a",
+                "on-error-container": "#ffb2b9",
+                "inverse-primary": "#134af1",
+                "surface-container": "#061934",
+                "tertiary-container": "#00eefc",
+                "on-primary": "#002283"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"],
+                "helvetica": ["Helvetica", "Arial", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<!-- Google Analytics -->
+<!-- CONFIGURATION: Remplacez G-XXXXXXXXXX par votre ID Google Analytics 4 -->
+<!-- 1. Allez sur https://analytics.google.com/ -->
+<!-- 2. Créez une nouvelle propriété -->
+<!-- 3. Copiez l'ID de mesure (format: G-XXXXXXXXXX) -->
+<!-- 4. Remplacez G-XXXXXXXXXX ci-dessous -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+  
+  // Track form submissions
+  document.addEventListener('submit', function(e) {
+    if (e.target.matches('form')) {
+      gtag('event', 'form_submission', {
+        'form_name': e.target.name || 'contact_form'
+      });
+    }
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="bg-white dark:bg-gray-950 text-black dark:text-gray-100 selection:bg-blue-100 dark:selection:bg-blue-900 selection:text-blue-900 dark:selection:text-blue-100 pt-20 transition-colors duration-300">
+<!-- Toast notification --><div id="toast" class="fixed top-5 right-5 z-50 hidden items-center gap-3 rounded-xl px-4 py-3 shadow-2xl text-sm font-semibold transition-all duration-300 transform" role="status" aria-live="polite"></div>
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800 shadow-sm transition-colors duration-300">
+<div class="flex justify-between items-center px-4 lg:px-8 py-2 max-w-7xl mx-auto w-full">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<img src="assets/images/logo haysoft.png" alt="HaySoft Systems Logo" class="h-14 w-auto object-contain dark:invert dark:brightness-110 transition-all duration-300 hover:scale-110"/>
+</div>
+
+<!-- Navigation Menu Desktop -->
+<div class="hidden lg:flex items-center space-x-8 font-helvetica text-sm font-semibold">
+<a class="text-blue-700 dark:text-gray-300 hover:text-blue-900 dark:hover:text-white px-3 py-2 rounded-lg transition-all duration-300 ease-in-out transform hover:scale-105" href="#services">
+Services
+</a>
+<a class="text-blue-700 dark:text-gray-300 hover:text-blue-900 dark:hover:text-white px-3 py-2 rounded-lg transition-all duration-300 ease-in-out transform hover:scale-105" href="#why-choose-us">
+Pourquoi nous
+</a>
+<a class="text-blue-700 dark:text-gray-300 hover:text-blue-900 dark:hover:text-white px-3 py-2 rounded-lg transition-all duration-300 ease-in-out transform hover:scale-105" href="#vision">
+Vision
+</a>
+<a class="text-blue-700 dark:text-gray-300 hover:text-blue-900 dark:hover:text-white px-3 py-2 rounded-lg transition-all duration-300 ease-in-out transform hover:scale-105" href="#testimonials">
+Témoignages
+</a>
+</div>
+
+<!-- CTA Button + Hamburger -->
+<div class="flex items-center gap-2 lg:gap-3">
+<!-- Dark Mode Toggle Button -->
+<button id="darkModeToggle" class="text-blue-700 hover:text-blue-900 dark:text-yellow-300 dark:hover:text-yellow-200 transition-colors p-2" aria-label="Toggle dark mode">
+<i id="darkModeIcon" class="fas fa-moon text-lg"></i>
+</button>
+<!-- Hamburger Menu Button (Mobile) -->
+<button id="mobileMenuBtn" class="lg:hidden text-blue-700 hover:text-blue-900 dark:text-gray-300 dark:hover:text-gray-100 transition-colors p-2" aria-label="Menu">
+<i class="fas fa-bars text-xl"></i>
+</button>
+<!-- CTA Button -->
+<a href="https://wa.me/50938511733?text=Bonjour%20HaySoft%20Systems%2C%0AJe%20souhaite%20demander%20un%20devis%20pour%20un%20projet.%20Pouvez-vous%20m%27aider%20%3F" target="_blank" class="gradient-bg px-3 lg:px-5 py-2 rounded-lg text-xs lg:text-sm font-bold text-white hover:shadow-lg hover:shadow-blue-700/30 transition-all duration-300 active:scale-95 flex items-center gap-2 whitespace-nowrap">
+<i class="fas fa-whatsapp text-sm"></i>
+<span class="hidden sm:inline text-xs">Devis</span>
+</a>
+</div>
+</nav>
+
+<!-- Mobile Menu Dropdown -->
+<div id="mobileMenu" class="hidden fixed top-20 left-0 w-full bg-white dark:bg-gray-900 shadow-lg z-40 transition-colors duration-300">
+<div class="flex flex-col px-6 py-4 gap-2 font-helvetica text-sm font-semibold">
+<a class="text-blue-700 dark:text-gray-300 hover:bg-blue-700 hover:text-white dark:hover:bg-blue-700 px-4 py-3 rounded-lg transition-all duration-300" href="#services" onclick="document.getElementById('mobileMenu').classList.add('hidden')">
+Services
+</a>
+<a class="text-blue-700 dark:text-gray-300 hover:bg-blue-700 hover:text-white dark:hover:bg-blue-700 px-4 py-3 rounded-lg transition-all duration-300" href="#why-choose-us" onclick="document.getElementById('mobileMenu').classList.add('hidden')">
+Pourquoi nous
+</a>
+<a class="text-blue-700 dark:text-gray-300 hover:bg-blue-700 hover:text-white dark:hover:bg-blue-700 px-4 py-3 rounded-lg transition-all duration-300" href="#vision" onclick="document.getElementById('mobileMenu').classList.add('hidden')">
+Vision
+</a>
+<a class="text-blue-700 dark:text-gray-300 hover:bg-blue-700 hover:text-white dark:hover:bg-blue-700 px-4 py-3 rounded-lg transition-all duration-300" href="#testimonials" onclick="document.getElementById('mobileMenu').classList.add('hidden')">
+Témoignages
+</a>
+</div>
+</div>
+
+<!-- Hero Section -->
+<section class="relative pt-12 pb-16 px-6 lg:pt-20 lg:pb-24 overflow-hidden bg-white dark:bg-gray-950 transition-colors duration-300">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10">
+<div class="absolute top-20 left-1/4 w-[500px] h-[500px] bg-blue-200/20 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-20 right-1/4 w-[400px] h-[400px] bg-blue-300/20 blur-[100px] rounded-full"></div>
+</div>
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 border border-blue-300 text-xs font-semibold tracking-wider text-blue-700 uppercase">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-700 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-blue-700"></span>
+</span>
+                    Votre partenaire numérique de nouvelle génération
+                </div>
+<h1 data-aos="fade-up" class="text-5xl lg:text-7xl font-extrabold font-headline leading-[1.1] tracking-tight text-blue-700">
+                    Propulsez <br>votre entreprise  <span class="gradient-text"> dans l'ère du numérique.</span>
+</h1>
+<p data-aos="fade-up" data-aos-delay="100" class="text-xl text-gray-700 font-body max-w-lg leading-relaxed">
+                    Nous créons des solutions sur mesure pour automatiser vos opérations et accélérer la croissance de votre entreprise.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a href="https://wa.me/50938511733?text=Bonjour%20HaySoft%20Systems%2C%0AJe%20souhaite%20demander%20un%20devis%20pour%20un%20projet.%20Pouvez-vous%20m%27aider%20%3F" target="_blank" class="gradient-bg px-8 py-4 rounded-xl font-bold text-white shadow-lg shadow-blue-700/20 hover:scale-[1.02] transition-transform block flex items-center gap-2 justify-center">
+<i class="fas fa-whatsapp"></i>
+                        Obtenir un devis
+                    </a>
+<a href="#services" class="px-8 py-4 rounded-xl font-bold border border-gray-400 text-gray-900 hover:bg-gray-100 transition-colors block">
+                        Voir nos services
+                    </a>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary/20 to-secondary/20 blur-2xl group-hover:blur-3xl transition-all duration-500"></div>
+<div class="relative glass border border-outline-variant/20 rounded-[2rem] overflow-hidden shadow-2xl">
+<a href="assets/images/hero-dashboard.jpg" class="glightbox" data-gallery="gallery1" data-title="HaySoft - Bureau moderne">
+<img alt="Photo réaliste d'un bureau moderne avec ordinateur et espace de travail contemporain" class="w-full h-auto object-cover opacity-90 group-hover:scale-105 transition-transform duration-700 cursor-pointer" src="assets/images/hero-dashboard.jpg" loading="lazy"/>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-16 px-6 bg-gray-50" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl lg:text-5xl font-bold font-headline tracking-tight text-blue-700">Notre expertise</h2>
+<div class="h-1 w-20 bg-gradient-to-r from-blue-700 to-blue-900 mx-auto rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="glass p-8 rounded-3xl border border-gray-300 hover:border-blue-700 transition-all group">
+<div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-700 mb-6 group-hover:bg-blue-700 group-hover:text-white transition-all">
+<i class="fas fa-laptop-code text-3xl"></i>
+</div>
+<h3 class="text-xl font-bold mb-3 font-headline text-blue-700">Développement de logiciels sur mesure</h3>
+<p class="text-gray-700 text-sm leading-relaxed">Applications d'entreprise personnalisées conçues pour évoluer avec les besoins opérationnels uniques de votre entreprise.</p>
+</div>
+<!-- Service 2 -->
+<div class="glass p-8 rounded-3xl border border-gray-300 hover:border-blue-700 transition-all group">
+<div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-700 mb-6 group-hover:bg-blue-700 group-hover:text-white transition-all">
+<i class="fas fa-arrows-rotate text-3xl"></i>
+</div>
+<h3 class="text-xl font-bold mb-3 font-headline text-blue-700">Digitalisation d'entreprise</h3>
+<p class="text-gray-700 text-sm leading-relaxed">Modernisez vos processus hérités et transitionnez vos flux de travail vers l'ère numérique grâce à une automatisation transparente.</p>
+</div>
+<!-- Service 3 -->
+<div class="glass p-8 rounded-3xl border border-gray-300 hover:border-blue-700 transition-all group">
+<div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-700 mb-6 group-hover:bg-blue-700 group-hover:text-white transition-all">
+<i class="fas fa-mobile-screen text-3xl"></i>
+</div>
+<h3 class="text-xl font-bold mb-3 font-headline text-blue-700">Applications Web &amp; Mobiles</h3>
+<p class="text-gray-700 text-sm leading-relaxed">Applications multiplateformes haute performance offrant des expériences utilisateur exceptionnelles sur tous les appareils.</p>
+</div>
+<!-- Service 4 -->
+<div class="glass p-8 rounded-3xl border border-gray-300 hover:border-blue-700 transition-all group">
+<div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-700 mb-6 group-hover:bg-blue-700 group-hover:text-white transition-all">
+<i class="fas fa-box text-3xl"></i>
+</div>
+<h3 class="text-xl font-bold mb-3 font-headline text-blue-700">Systèmes d'inventaire et de vente</h3>
+<p class="text-gray-700 text-sm leading-relaxed">Outils robustes de point de vente et de gestion d'inventaire optimisés pour les exigences du marché local.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us / Bento Grid -->
+<section class="py-16 px-6 bg-white" id="why-choose-us">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 grid-rows-2 gap-6 h-auto md:h-[600px]">
+<div class="md:col-span-2 md:row-span-1 glass border border-gray-300 rounded-3xl p-10 flex flex-col justify-end relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-blue-100 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<span class="text-blue-700 text-5xl mb-6"><i class="fas fa-book-open"></i></span>
+<h3 class="text-3xl font-bold font-headline mb-4 text-blue-700">Expertise du marché local</h3>
+<p class="text-gray-700 max-w-md">Profondément enracinés en Haïti, nous comprenons les défis et opportunités uniques du paysage commercial local mieux que quiconque.</p>
+</div>
+<div class="md:col-span-1 md:row-span-2 glass border border-gray-300 rounded-3xl p-10 flex flex-col items-center justify-center text-center group bg-gray-100">
+<div class="w-24 h-24 bg-gradient-to-br from-blue-700 to-blue-900 rounded-full flex items-center justify-center mb-8 shadow-xl shadow-blue-700/20">
+<i class="fas fa-headset text-white text-4xl"></i>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-4 text-blue-700">Support rapide et fiable</h3>
+<p class="text-gray-700">Assistance technique 24h/24. Nous sommes là quand vous en avez le plus besoin, assurant que vos systèmes ne s'arrêtent jamais.</p>
+<div class="mt-8 space-y-2 w-full">
+<div class="h-1.5 w-full bg-gray-300 rounded-full overflow-hidden">
+<div class="h-full bg-blue-700 w-[98%]"></div>
+</div>
+<p class="text-xs text-gray-600 font-medium">Taux de satisfaction client de 98%</p>
+</div>
+</div>
+<div class="md:col-span-1 glass border border-gray-300 rounded-3xl p-10 group">
+<span class="text-blue-700 text-4xl mb-6"><i class="fas fa-cubes"></i></span>
+<h3 class="text-2xl font-bold font-headline mb-4 text-blue-700">Solutions adaptées</h3>
+<p class="text-gray-700">Nous ne croyons pas aux solutions universelles. Chaque système est conçu sur mesure pour vos objectifs spécifiques.</p>
+</div>
+<div class="md:col-span-1 glass border border-gray-300 rounded-3xl p-10 group">
+<span class="text-blue-700 text-4xl mb-6"><i class="fas fa-hand-pointer"></i></span>
+<h3 class="text-2xl font-bold font-headline mb-4 text-blue-700">Systèmes faciles à utiliser</h3>
+<p class="text-gray-700">Une technologie sophistiquée cachée derrière des interfaces intuitives que n'importe qui peut maîtriser en quelques minutes.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-16 px-6 bg-white" id="pricing">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20 space-y-4">
+<h2 data-aos="fade-up" class="text-4xl lg:text-5xl font-bold font-headline text-blue-700">Nos Plans Tarifaires</h2>
+<p data-aos="fade-up" data-aos-delay="100" class="text-gray-600 max-w-2xl mx-auto">Solutions adaptées à votre budget, de la startup à l'entreprise</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<!-- Plan Starter -->
+<div data-aos="fade-up" class="rounded-2xl border-2 border-gray-300 p-8 hover:border-blue-700 hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="mb-6">
+<h3 class="text-2xl font-bold text-blue-700 mb-2">Starter</h3>
+<p class="text-gray-600 text-sm">Parfait pour les petits projets</p>
+</div>
+<div class="mb-8">
+<div class="text-4xl font-bold text-blue-900">$500 us </div>
+<p class="text-gray-600 text-sm">Tarif unique, pas d'abonnement</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Site web 5 pages</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Design responsive</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">SEO basique</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Support email</span>
+</li>
+</ul>
+<a href="https://wa.me/50938511733?text=Bonjour%20HaySoft%20Systems%2C%0AJe%20suis%20int%C3%A9ress%C3%A9%20par%20le%20plan%20Starter" target="_blank" class="w-full py-4 px-6 rounded-2xl border-2 border-blue-700 text-blue-700 font-bold hover:bg-blue-700 hover:text-white hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95">
+<i class="fas fa-arrow-right"></i>
+Choisir ce plan
+</a>
+</div>
+<!-- Plan Professional -->
+<div data-aos="fade-up" data-aos-delay="100" class="rounded-2xl border-2 border-blue-700 p-8 bg-gradient-to-br from-blue-50 to-white shadow-xl hover:shadow-2xl transition-all duration-300 flex flex-col relative">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-blue-700 text-white px-4 py-1 rounded-full text-sm font-bold">POPULAIRE</div>
+<div class="mb-6 mt-2">
+<h3 class="text-2xl font-bold text-blue-700 mb-2">Professional</h3>
+<p class="text-gray-600 text-sm">Le plus recommandé</p>
+</div>
+<div class="mb-8">
+<div class="text-4xl font-bold text-blue-900">$1,500 us </div>
+<p class="text-gray-600 text-sm">Projet complet</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Site web illimité</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">App mobile native</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">SEO avancé</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">3 mois support</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Formation équipe</span>
+</li>
+</ul>
+<a href="https://wa.me/50938511733?text=Bonjour%20HaySoft%20Systems%2C%0AJe%20suis%20int%C3%A9ress%C3%A9%20par%20le%20plan%20Professional" target="_blank" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-blue-700 to-blue-600 text-white font-bold hover:from-blue-900 hover:to-blue-800 hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95 shadow-md">
+<i class="fas fa-rocket"></i>
+Choisir ce plan
+</a>
+</div>
+<!-- Plan Enterprise -->
+<div data-aos="fade-up" data-aos-delay="200" class="rounded-2xl border-2 border-gray-300 p-8 hover:border-blue-700 hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="mb-6">
+<h3 class="text-2xl font-bold text-blue-700 mb-2">Enterprise</h3>
+<p class="text-gray-600 text-sm">Solutions personnalisées</p>
+</div>
+<div class="mb-8">
+<div class="text-4xl font-bold text-blue-900">Sur devis</div>
+<p class="text-gray-600 text-sm">Selon vos besoins</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Système complet</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">API & intégrations</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Support 24/7</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Infrastructure cloud</span>
+</li>
+<li class="flex gap-3">
+<i class="fas fa-check text-green-500 mt-1"></i>
+<span class="text-gray-700">Équipe dédiée</span>
+</li>
+</ul>
+<a href="https://wa.me/50938511733?text=Bonjour%20HaySoft%20Systems%2C%0AJe%20suis%20int%C3%A9ress%C3%A9%20par%20le%20plan%20Enterprise" target="_blank" class="w-full py-4 px-6 rounded-2xl border-2 border-blue-700 text-blue-700 font-bold hover:bg-blue-700 hover:text-white hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95">
+<i class="fas fa-phone"></i>
+Demander un devis
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Vision Section -->
+<section class="py-16 px-6 relative overflow-hidden bg-gray-50" id="vision">
+<div class="max-w-7xl mx-auto glass rounded-[3rem] p-12 lg:p-24 border border-gray-300 flex flex-col lg:flex-row items-center gap-16">
+<div class="lg:w-1/2 space-y-8">
+<h2 class="text-4xl lg:text-6xl font-extrabold font-headline leading-tight text-blue-700">
+                    Autonomiser votre <span class="gradient-text">entreprises</span> grâce nos technologies sur mesure
+                </h2>
+<p class="text-lg text-gray-700 font-body leading-relaxed">
+                    Notre vision est de combler le fossé numérique en Haïti. Nous construisons l'infrastructure qui permet aux entrepreneurs locaux de rivaliser sur la scène mondiale, une solution logicielle sur mesure à la fois.
+                </p>
+<div class="flex items-center gap-6">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-white bg-blue-200"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-blue-400"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-blue-600"></div>
+</div>
+<p class="text-sm font-semibold text-blue-700">Approuvé par plus de 50 entreprises haïtiennes</p>
+</div>
+</div>
+<div class="lg:w-1/2">
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/20 blur-3xl opacity-50"></div>
+<a href="assets/images/technology-network.jpg" class="glightbox" data-gallery="gallery1" data-title="HaySoft - Infrastructure technologique">
+<img alt="Photo de technologie et réseau, connection numérique et infrastructure moderne" class="rounded-3xl shadow-2xl relative cursor-pointer hover:opacity-80 transition-opacity" src="assets/images/technology-network.jpg" loading="lazy"/>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Preview / Dashboard Section -->
+<section class="py-16 px-6 bg-white">
+<div class="max-w-7xl mx-auto text-center space-y-12">
+<div class="space-y-4">
+<h2 class="text-4xl font-bold font-headline text-blue-700">Des analyses puissantes à portée de main</h2>
+<p class="text-gray-700 max-w-2xl mx-auto">Obtenez une vue d'ensemble de toute votre activité commerciale grâce à nos tableaux de bord haute performance.</p>
+</div>
+<div class="relative mx-auto max-w-5xl rounded-[2rem] p-4 glass border border-gray-300 shadow-2xl">
+<div class="rounded-[1.5rem] overflow-hidden bg-gray-100">
+<a href="assets/images/dashboard-mockup.jpg" class="glightbox" data-gallery="gallery1" data-title="HaySoft - Tableau de bord">
+<img alt="Capture d'écran de tableau de bord et maquette de logiciel professionnel" class="w-full opacity-80 cursor-pointer hover:opacity-100 transition-opacity" src="assets/images/dashboard-mockup.jpg" loading="lazy"/>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials avec Swiper Carousel -->
+<section class="py-20 px-6 bg-gradient-to-b from-white via-blue-50 to-white dark:from-gray-900 dark:via-gray-800 dark:to-gray-900" id="testimonials">
+<div class="max-w-7xl mx-auto">
+<div class="space-y-2 mb-20 text-center">
+<p class="text-blue-700 dark:text-blue-400 font-semibold uppercase tracking-widest text-sm">Témoignages</p>
+<h2 data-aos="fade-up" class="text-5xl font-bold font-headline text-gray-900 dark:text-white mb-4">Ce que disent nos clients</h2>
+<p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">Découvrez comment les leaders haïtiens transforment leur entreprise avec HaySoft Systems</p>
+<div class="w-20 h-1 bg-gradient-to-r from-blue-700 to-blue-500 mx-auto mt-6"></div>
+</div>
+<!-- Swiper Container -->
+<div class="swiper testimonialSwiper">
+<div class="swiper-wrapper">
+<!-- Testimonial 1 -->
+<div class="swiper-slide">
+<div class="bg-white dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-700 flex flex-col h-full shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-105" data-aos="fade-up" data-aos-delay="100">
+<!-- Stars -->
+<div class="flex gap-1 mb-6">
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+</div>
+<div class="text-blue-700 dark:text-blue-400 mb-4">
+<i class="fas fa-quote-left text-3xl opacity-30"></i>
+</div>
+<p class="text-lg leading-relaxed mb-8 flex-grow text-gray-700 dark:text-gray-100">"HaySoft n'a pas seulement construit notre site web ; ils ont modernisé tout notre processus de vente. Notre efficacité a augmenté de 40 % depuis le lancement."</p>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-gray-700">
+<div class="w-14 h-14 rounded-full bg-gradient-to-br from-blue-700 to-blue-900 flex items-center justify-center text-white font-bold text-lg shadow-md">JP</div>
+<div>
+<h4 class="font-bold font-headline text-gray-900 dark:text-white text-lg">Walguens Pierre</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">PDG, SpeedyRide Services</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="swiper-slide">
+<div class="bg-white dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-700 flex flex-col h-full shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-105" data-aos="fade-up" data-aos-delay="200">
+<!-- Stars -->
+<div class="flex gap-1 mb-6">
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+</div>
+<div class="text-blue-700 dark:text-blue-400 mb-4">
+<i class="fas fa-quote-left text-3xl opacity-30"></i>
+</div>
+<p class="text-lg leading-relaxed mb-8 flex-grow text-gray-700 dark:text-gray-100">"Le niveau de support et la profondeur technique apportés par HaySoft sont inégalés sur le marché local. Ce sont de véritables partenaires dans notre croissance."</p>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-gray-700">
+<div class="w-14 h-14 rounded-full bg-gradient-to-br from-pink-500 to-blue-700 flex items-center justify-center text-white font-bold text-lg shadow-md">MC</div>
+<div>
+<h4 class="font-bold font-headline text-gray-900 dark:text-white text-lg">Belfort Michelson</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Administrateur, AGROHN </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="swiper-slide">
+<div class="bg-white dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-700 flex flex-col h-full shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-105" data-aos="fade-up" data-aos-delay="300">
+<!-- Stars -->
+<div class="flex gap-1 mb-6">
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+<i class="fas fa-star text-yellow-400 text-lg"></i>
+</div>
+<div class="text-blue-700 dark:text-blue-400 mb-4">
+<i class="fas fa-quote-left text-3xl opacity-30"></i>
+</div>
+<p class="text-lg leading-relaxed mb-8 flex-grow text-gray-700 dark:text-gray-100">"Passer au numérique était intimidant, mais la conception de leur interface a permis à mon équipe de s'adapter très facilement. Hautement recommandé."</p>
+<div class="flex items-center gap-4 pt-6 border-t border-gray-100 dark:border-gray-700">
+<div class="w-14 h-14 rounded-full bg-gradient-to-br from-green-600 to-blue-700 flex items-center justify-center text-white font-bold text-lg shadow-md">RS</div>
+<div>
+<h4 class="font-bold font-headline text-gray-900 dark:text-white text-lg">Robert S. Junior</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400">Fondateur, Blue Solutions</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Navigation buttons -->
+<div class="flex gap-6 mt-16 justify-center items-center">
+<button class="testimonial-prev w-12 h-12 rounded-full bg-white dark:bg-gray-800 border-2 border-blue-700 dark:border-blue-400 flex items-center justify-center hover:bg-blue-700 hover:text-white dark:hover:bg-blue-700 transition-all duration-300 text-blue-700 dark:text-blue-400 shadow-md hover:shadow-lg transform hover:scale-110">
+<i class="fas fa-arrow-left text-lg"></i>
+</button>
+<div class="swiper-pagination flex justify-center items-center"></div>
+<button class="testimonial-next w-12 h-12 rounded-full bg-white dark:bg-gray-800 border-2 border-blue-700 dark:border-blue-400 flex items-center justify-center hover:bg-blue-700 hover:text-white dark:hover:bg-blue-700 transition-all duration-300 text-blue-700 dark:text-blue-400 shadow-md hover:shadow-lg transform hover:scale-110">
+<i class="fas fa-arrow-right text-lg"></i>
+</button>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-16 px-6 bg-gradient-to-b from-white to-blue-50" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl lg:text-5xl font-bold font-headline tracking-tight text-blue-700">Parlons de Votre Projet</h2>
+<p class="text-gray-700 max-w-2xl mx-auto text-lg">Notre équipe dédiée est prête à vous aider. Contactez-nous pour une consultation gratuite.</p>
+</div>
+<div class="glass rounded-[3rem] overflow-hidden border border-gray-300 shadow-2xl">
+<div class="grid md:grid-cols-2 gap-0">
+<!-- Image côté gauche -->
+<div class="hidden md:block relative overflow-hidden bg-blue-700">
+<a href="assets/images/contact-agent.jpg" class="glightbox" data-gallery="gallery1" data-title="HaySoft - Service client">
+<img alt="Femme noire professionnelle en call center avec casque, service client" class="w-full h-full object-cover cursor-pointer hover:opacity-90 transition-opacity" src="assets/images/contact-agent.jpg" loading="lazy"/>
+</a>
+<div class="absolute inset-0 bg-gradient-to-t from-blue-900/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8 text-white">
+<h3 class="text-2xl font-bold mb-2 font-headline">Support 24/7</h3>
+<p class="text-blue-100">Notre équipe vous aide à chaque étape</p>
+</div>
+</div>
+<!-- Formulaire côté droit -->
+<div class="p-8 md:p-12 lg:p-16">
+<div class="space-y-8">
+<!-- Info Contact -->
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-2xl bg-blue-100 flex items-center justify-center text-blue-700 flex-shrink-0 mt-1">
+<i class="fas fa-envelope"></i>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 mb-1">Email</h4>
+<p class="text-gray-700">contact@haysoft.ht</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-2xl bg-blue-100 flex items-center justify-center text-blue-700 flex-shrink-0 mt-1">
+<i class="fas fa-map-marker-alt"></i>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 mb-1">Localisation</h4>
+<p class="text-gray-700">Gonaives, Haïti</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-2xl bg-blue-100 flex items-center justify-center text-blue-700 flex-shrink-0 mt-1">
+<i class="fas fa-clock"></i>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 mb-1">Disponibilité</h4>
+<p class="text-gray-700">24h/24, 7j/7</p>
+</div>
+</div>
+</div>
+<!-- Divider -->
+<div class="border-t border-gray-200"></div>
+<!-- Formulaire -->
+<!-- 
+CONFIGURATION: Formspree est activé pour votre ID.
+1. Formspree URL : https://formspree.io/f/mbdprpyv
+-->
+<form id="contactForm" class="space-y-5" action="https://formspree.io/f/mbdprpyv" method="POST" onsubmit="return handleFormSubmit(event)">
+<div>
+<label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-2">Nom complet</label>
+<input class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-700 focus:bg-white dark:focus:bg-gray-700 transition-all text-gray-900 dark:text-white" placeholder="Votre nom ici.." type="text" name="nom" required/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-2">Adresse e-mail</label>
+<input class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-700 focus:bg-white dark:focus:bg-gray-700 transition-all text-gray-900 dark:text-white" placeholder="jean@exemple.com" type="email" name="email" required/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-2">Numéro de téléphone</label>
+<input class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-700 focus:bg-white dark:focus:bg-gray-700 transition-all text-gray-900 dark:text-white" placeholder="+509 " type="tel" name="telephone"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-gray-800 dark:text-gray-200 mb-2">Détails du projet</label>
+<textarea class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-700 focus:bg-white dark:focus:bg-gray-700 transition-all text-gray-900 dark:text-white" placeholder="Décrivez votre projet et vos besoins..." rows="4" name="message" required></textarea>
+</div>
+<button id="submitBtn" type="submit" class="w-full gradient-bg py-4 rounded-xl text-white font-bold font-headline shadow-lg shadow-blue-700/25 hover:shadow-xl hover:shadow-blue-700/40 transition-all active:scale-95">
+Envoyer ma demande
+</button>
+<p class="text-xs text-gray-600 dark:text-gray-400 text-center">Nous vous répondrons dans un instant</p>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white w-full py-16 px-6 border-t border-gray-300">
+<div class="max-w-7xl mx-auto">
+<!-- Newsletter Section -->
+<div class="mb-16 pb-12 border-b border-gray-200">
+<div class="max-w-md">
+<h3 class="text-lg font-bold text-blue-700 mb-2">Restez informé</h3>
+<p class="text-gray-600 text-sm mb-4">Recevez nos mises à jour et conseils technologiques</p>
+<form class="flex gap-2" onsubmit="handleNewsletterSubmit(event)">
+<input type="email" placeholder="votre@email.com" class="flex-1 bg-gray-50 border border-gray-300 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-blue-700" required/>
+<button type="submit" class="gradient-bg px-4 py-2 rounded-lg text-white text-sm font-bold hover:shadow-lg transition-all">S'abonner</button>
+</form>
+</div>
+</div>
+<!-- Main Footer Content -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-12 mb-12">
+<!-- Brand -->
+<div class="space-y-4 md:col-span-1">
+<div class="text-lg font-bold text-blue-700">HaySoft<span class="text-blue-900">Systems</span></div>
+<p class="text-gray-600 text-sm leading-relaxed">Ingénierie numérique pour la prochaine génération d'Haïti.</p>
+<!-- Social Icons -->
+<div class="flex gap-3 pt-2">
+<a href="https://www.facebook.com/profile.php?id=61578406269057" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 hover:bg-blue-700 hover:text-white transition-all hover:scale-110">
+<i class="fab fa-facebook-f text-sm"></i>
+</a>
+<a href="https://linkedin.com" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 hover:bg-blue-700 hover:text-white transition-all hover:scale-110">
+<i class="fab fa-linkedin-in text-sm"></i>
+</a>
+<a href="https://www.instagram.com/haysoftsystems" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 hover:bg-blue-700 hover:text-white transition-all hover:scale-110">
+<i class="fab fa-instagram text-sm"></i>
+</a>
+<a href="https://wa.me/50938511733" target="_blank" rel="noopener" class="w-9 h-9 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 hover:bg-blue-700 hover:text-white transition-all hover:scale-110">
+<i class="fab fa-whatsapp text-sm"></i>
+</a>
+</div>
+</div>
+<!-- Solutions -->
+<div class="space-y-4">
+<h4 class="font-bold text-gray-900 text-sm uppercase tracking-widest">Solutions</h4>
+<nav class="flex flex-col space-y-2">
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#services">Web & Mobile</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#services">Systèmes Cloud</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#services">Systeme POS</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#services">Logiciel sur Mesure</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#services">Support 24/7</a>
+
+</nav>
+</div>
+<!-- Company -->
+<div class="space-y-4">
+<h4 class="font-bold text-gray-900 text-sm uppercase tracking-widest">Entreprise</h4>
+<nav class="flex flex-col space-y-2">
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#vision">Notre Vision</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#why-choose-us">Pourquoi nous</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#testimonials">Témoignages</a>
+</nav>
+</div>
+<!-- Legal -->
+<div class="space-y-4">
+<h4 class="font-bold text-gray-900 text-sm uppercase tracking-widest">Légal</h4>
+<nav class="flex flex-col space-y-2">
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#">Confidentialité</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#">Conditions</a>
+<a class="text-gray-600 hover:text-blue-700 transition-colors text-sm" href="#">Contact</a>
+</nav>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-600 text-xs">© 2024 HaySoft Systems. Tous droits réservés.</p>
+<p class="text-gray-600 text-xs">Developpé par l'équipe HaySoft Systems.</p>
+</div>
+</div>
+</footer>
+<script>
+// Fonction pour gérer la soumission de la newsletter
+function handleNewsletterSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const email = form.querySelector('input[type="email"]').value;
+    const btn = form.querySelector('button');
+    const btnText = btn.innerText;
+    
+    btn.innerText = '⏳ Inscription...';
+    btn.disabled = true;
+    
+    // Simulation d'envoi - vous pouvez intégrer Mailchimp ou autre service
+    setTimeout(() => {
+        alert(`✓ Merci! Un email de confirmation a été envoyé à ${email}`);
+        form.reset();
+        btn.innerText = btnText;
+        btn.disabled = false;
+    }, 1000);
+}
+
+// Fonction pour gérer la soumission du formulaire
+function showToast(message, success = true) {
+    const toast = document.getElementById('toast');
+    toast.textContent = message;
+    toast.classList.remove('hidden', 'translate-y-[-10px]');
+    toast.classList.add('flex', 'opacity-100');
+    toast.style.backgroundColor = success ? 'rgba(34, 197, 94, 0.95)' : 'rgba(239, 68, 68, 0.95)';
+    toast.style.color = '#ffffff';
+    setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+        setTimeout(() => {
+            toast.classList.add('hidden');
+            toast.classList.remove('flex');
+        }, 400);
+    }, 2600);
+}
+
+async function handleFormSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const submitBtn = form.querySelector('button[type="submit"]');
+    if (!submitBtn) return true;
+
+    submitBtn.disabled = true;
+    const originalText = submitBtn.innerText;
+    submitBtn.innerText = '⏳ Envoi en cours...';
+
+    const formData = new FormData(form);
+
+    try {
+        const response = await fetch(form.action, {
+            method: 'POST',
+            body: formData,
+            headers: {
+                'Accept': 'application/json'
+            }
+        });
+
+        if (response.ok) {
+            Swal.fire({
+                icon: 'success',
+                title: 'Message envoyé',
+                text: 'Merci ! Nous avons bien reçu votre demande.',
+                timer: 2500,
+                showConfirmButton: false,
+                toast: true,
+                position: 'top-end'
+            });
+            showToast('✅ Message envoyé avec succès !', true);
+            form.reset();
+            submitBtn.innerText = '✓ Envoyé';
+            setTimeout(() => {
+                submitBtn.innerText = originalText;
+                submitBtn.disabled = false;
+            }, 1200);
+            return false;
+        } else {
+            const data = await response.json();
+            const errorMsg = data.error || 'Erreur lors de l’envoi.';
+            Swal.fire({
+                icon: 'error',
+                title: 'Échec de l’envoi',
+                text: errorMsg,
+                timer: 3000,
+                showConfirmButton: false,
+                toast: true,
+                position: 'top-end'
+            });
+            showToast(`❌ ${errorMsg}`, false);
+            submitBtn.innerText = originalText;
+            submitBtn.disabled = false;
+            return false;
+        }
+    } catch (error) {
+        Swal.fire({
+            icon: 'error',
+            title: 'Erreur connexion',
+            text: 'Impossible de contacter le serveur. Vérifiez votre connexion.',
+            timer: 3000,
+            showConfirmButton: false,
+            toast: true,
+            position: 'top-end'
+        });
+        showToast('❌ Impossible de contacter le serveur. Vérifiez votre connexion.', false);
+        submitBtn.innerText = originalText;
+        submitBtn.disabled = false;
+        return false;
+    }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize Swiper Testimonials Carousel
+    const swiper = new Swiper('.testimonialSwiper', {
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 32,
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+            dynamicBullets: true
+        },
+        navigation: {
+            nextEl: '.testimonial-next',
+            prevEl: '.testimonial-prev',
+        },
+        breakpoints: {
+            768: {
+                slidesPerView: 2,
+            },
+            1024: {
+                slidesPerView: 3,
+            }
+        }
+    });
+    
+    // Smooth scroll pour les liens d'ancrage
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Dark Mode Toggle
+    const darkModeToggle = document.getElementById('darkModeToggle');
+    const darkModeIcon = document.getElementById('darkModeIcon');
+    const html = document.documentElement;
+    
+    // Check if dark mode was saved in localStorage
+    if (localStorage.getItem('darkMode') === 'true') {
+        html.classList.add('dark');
+        darkModeIcon.classList.remove('fa-moon');
+        darkModeIcon.classList.add('fa-sun');
+    }
+    
+    if (darkModeToggle) {
+        darkModeToggle.addEventListener('click', function() {
+            html.classList.toggle('dark');
+            
+            // Save preference
+            if (html.classList.contains('dark')) {
+                localStorage.setItem('darkMode', 'true');
+                darkModeIcon.classList.remove('fa-moon');
+                darkModeIcon.classList.add('fa-sun');
+            } else {
+                localStorage.setItem('darkMode', 'false');
+                darkModeIcon.classList.remove('fa-sun');
+                darkModeIcon.classList.add('fa-moon');
+            }
+        });
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    
+    if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Fermer le menu quand on clique en dehors
+        document.addEventListener('click', function(event) {
+            if (!event.target.closest('nav') && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    }
+});
+</script>
+<!-- AOS JS for Scroll Animations -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<!-- Swiper JS for Testimonials Carousel -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- GLightbox JS for Image Lightbox -->
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    // Initialize Lightbox
+    const lightbox = GLightbox({
+        selector: '.glightbox',
+        touchNavigation: true,
+        loop: true,
+        autoplayVideos: true,
+        plyr: {
+            css: 'https://cdn.plyr.io/3.7.8/plyr.css',
+            js: 'https://cdn.plyr.io/3.7.8/plyr.js',
+            controls: ['play-large', 'play', 'progress', 'current-time', 'mute', 'volume', 'captions', 'settings', 'pip', 'airplay', 'download', 'fullscreen']
+        }
+    });
+    
+    // Initialize AOS
+    AOS.init({
+        duration: 800,
+        once: false,
+        offset: 100
+    });
+</script>
+</body></html>

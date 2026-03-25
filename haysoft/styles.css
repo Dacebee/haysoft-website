@@ -1,0 +1,43 @@
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #0052cc;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-color: #0052cc !important;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #0052cc 0%, #003d99 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #0052cc 0%, #003d99 100%);
+    color: white;
+}
+
+a {
+    color: #0052cc;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #003d99;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
